@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bhumika Sharma | Operations & Project Management Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#fff;--ink:#14213d;--soft:#f1e9da;--line:#ddd3bf;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1626;--ink:#eee9df;--soft:#1d2840;--line:#34415e;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1626;--ink:#eee9df;--soft:#1d2840;--line:#34415e;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Public Sans',system-ui,sans-serif}
+main,header{max-width:760px;margin:auto;padding:16px}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.15;margin:24px 0 12px}h1{font-size:2.5rem}h2{font-size:1.8rem}
+nav{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--line);padding-bottom:12px}
+a{color:inherit}nav a{padding:6px 10px;text-decoration:none;border-radius:4px}nav a[aria-current]{background:var(--ink);color:var(--bg)}
+button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--ink);border-radius:4px;padding:6px 12px;cursor:pointer;margin:0 4px 6px 0}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.box{background:var(--soft);padding:14px 16px;margin:12px 0;border-radius:4px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border-bottom:1px solid var(--line);text-align:left;padding:8px;vertical-align:top}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600}
+label{display:block;padding:5px 0}progress{width:100%;accent-color:var(--ink)}
+.sheet td,.sheet th{border:1px solid var(--line);padding:4px 8px}.sheet th{background:var(--soft);text-align:center}
+</style></head><body>
+<header><nav id="nav"></nav></header>
+<main id="main"></main>
+<script>
+// Fill these in to show your contact links
+const CONTACT={email:"bhumikasharma2021@gmail.com",phone:"8920589121"};
+const $=s=>document.querySelector(s);
+const table=(h,r)=>`<div class="wrap"><table><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr>${r.map(a=>`<tr>${a.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</table></div>`;
+const acc=a=>a.map(([t,b])=>`<details><summary>${t}</summary><p>${b}</p></details>`).join("");
+const sim='<p class="box">Self-initiated simulation. The scenario, team and targets are hypothetical, and no results are claimed.</p>';
+const pages={
+home:["Home",`<h1>Bhumika Sharma</h1><h2>Applying for an entry-level Operations role</h2>
+<p>I’m a third-year BTech Computer Science Engineering student at Inderprastha Engineering College (class of 2028). I have no formal work experience yet, so this is a small operations and strategy portfolio showing how I would think on the job.</p>
+<h2>What to look for</h2>
+<div class="box"><b>I can organise.</b> Owners, timelines and trackers for a 30-student event. <a href="#launch">See the event launch</a></div>
+<div class="box"><b>I can take responsibility for an idea.</b> A takeover planned from brief to final report. <a href="#takeover">See the takeover plan</a></div>
+<div class="box"><b>I can work through a problem.</b> Likely causes, fixes and measures for a team missing deadlines. <a href="#improve">See the team fix</a></div>
+<p>Email: <a href="mailto:bhumikasharma2021@gmail.com">bhumikasharma2021@gmail.com</a><br>Phone: <a href="tel:+918920589121">+91 8920589121</a></p>
+<p>Engineering teaches me to break a problem into parts and find where it fails. I want to apply that to how teams work.</p>
+<h2>Tools I’m learning</h2><p>Notion, Google Sheets, Google Forms, Canva and Trello, at beginner level.</p>`],
+takeover:["Takeover",`<h1>The Startup Takeover Operations Playbook</h1>${sim}
+<p>A takeover can mean running a social account, a campus activation, a joint campaign or taking over ongoing work. I would confirm the meaning first. Here it is a one-day Instagram takeover by a college club for a fictional startup, targeting 40 sign-ups on a ₹2,000 budget.</p>
+<h2>Go/no-go check</h2><div id="checks">${["Written permissions received","All posts approved","Sign-up link tested","Backup publisher named","Escalation contact available"].map(x=>`<label><input type="checkbox"> ${x}</label>`).join("")}</div><p class="box" id="verdict" role="status"></p>
+<h2>Something goes wrong. What do I do?</h2><div id="what"></div><p class="box" id="answer" role="status">Pick a problem to see my response.</p>
+<h2>Plan</h2>${acc([["Stakeholders","Marketing lead (approver), founder, club president, student creators, faculty coordinator and audience."],["Roles","Coordinator owns the calendar and report. Designer owns assets. Marketing lead approves and publishes, so no password is shared. A community responder handles messages."],["Timeline","Day -10 brief, -7 calendar, -4 drafts, -2 approvals, -1 rehearsal, Day 0 live, +3 report."],["Communication","One chat, one tracker, one file folder. Decisions are logged the same day. Urgent issues get a phone call."],["Resources","₹1,000 promotion, ₹600 participation rewards, ₹400 reserve."],["Success measures","40 sign-ups, every post approved, 90% of slots on time, genuine questions answered within an hour."]])}`],
+launch:["Event launch",`<h1>Launching a career event for 30 students</h1>${sim}
+<p>A 90-minute online session. I lead with a speaker coordinator, outreach volunteer, designer and tech host. Targets: 45 registrations, 30 attendees, 18 feedback replies.</p>
+<h2>Task board demo</h2><p>Select a status to move it forward.</p><progress id="bar" max="14" value="0" aria-label="Board progress"></progress><div id="tasks"></div>
+<h2>Example tracker in Google Sheets</h2><p>Sample layout with made-up data, not a record of a real event.</p>
+<div class="wrap"><table class="sheet"><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr><th>1</th><td><b>Task</b></td><td><b>Owner</b></td><td><b>Due</b></td><td><b>Status</b></td></tr><tr><th>2</th><td>Approve brief</td><td>Project lead</td><td>Day 1</td><td>Done</td></tr><tr><th>3</th><td>Confirm speaker</td><td>Speaker coordinator</td><td>Day 8</td><td>Done</td></tr><tr><th>4</th><td>Registration form</td><td>Outreach</td><td>Day 7</td><td>Done</td></tr><tr><th>5</th><td>Poster</td><td>Designer</td><td>Day 9</td><td>In progress</td></tr><tr><th>6</th><td>Test meeting link</td><td>Tech host</td><td>Day 17</td><td>Not started</td></tr><tr><th>7</th><td><b>Tasks done</b></td><td colspan="3">=COUNTIF(D2:D6,"Done") gives 3 of 5</td></tr></table></div>
+<p>One owner and one due date per task, so anything late is easy to spot and follow up.</p>
+<h2>Risks</h2>${acc([["Speaker cancels","Confirm three days ahead. Backup: second speaker or peer panel."],["Low registrations","If under 25 on Day 15, ask class representatives and clubs to share the form."],["Technical failure","Rehearse, name a co-host and keep a backup link."],["Personal data exposed","Collect only name, email and year, restrict access and delete after the report."]])}`],
+improve:["Team fix",`<h1>Fixing missed deadlines in an 8-person team</h1>${sim}
+<p>Open a symptom to see the likely cause and fix. I would check each through interviews before changing anything.</p>${acc([["Missed deadlines","Cause: blockers surface late. Fix: daily written update. Measure: on-time tasks, aiming for 80%."],["Poor communication","Cause: decisions stay in chats. Fix: a decision log."],["Unclear responsibilities","Cause: tasks have no single owner. Fix: one board, one owner and date per task."],["Repeated work","Cause: nobody sees what others are doing. Fix: Monday planning with three shared priorities."]])}
+<h2>Rollout</h2>${table(["Week","Action"],[["0","Interview and record a baseline"],["1","Set up board and owners"],["2","Start planning and updates"],["3","Add decision log and escalation"],["4","Keep, change or stop with the team"]])}
+<p>Limits: the team may see it as extra admin, and four weeks is only an early signal.</p>`],
+playbook:["SOP",`<h1>How I would run a project</h1><p>A self-written draft, not yet used in a company.</p>${acc([["1. Initiate","Write a one-page brief: goal, scope, deadline, budget, approver."],["2. Allocate and delegate","Tasks of one to three days, one owner each. Share the outcome, deadline and decision limits."],["3. Track","Not started, In progress, Blocked, Review, Done. Renegotiate dates before they pass."],["4. Escalate","Stuck for half a day: tell the lead. Milestone at risk: take options to the approver. Safety, data, legal or money issue: immediately."],["5. Check quality","Someone other than the creator reviews against the brief."],["6. Close","Hand over files, record lessons, assign open items."]])}`],
+contact:["Contact",`<h1>Contact</h1><p>I’m open to entry-level operations and project coordination roles, and I welcome feedback.</p><div id="links"></div>`]};
+const probs={"Creator drops out":"Give the slot to the named backup and tell the marketing lead.","A wrong post goes live":"Hide it, inform the lead at once, post a correction and log it.","Engagement is low":"Change the call to action once, then record whether it helped.","Account access fails":"The backup publisher takes over while the lead recovers access."};
+const states=["Not started","In progress","Done"],done=Array(7).fill(0);
+const names=["Approve brief","Confirm speaker","Open registration","Design poster","Promote event","Test meeting link","Collect feedback"];
+function show(){
+let k=location.hash.slice(1);if(!pages[k])k="home";
+$("#nav").innerHTML=Object.entries(pages).map(([i,p])=>`<a href="#${i}"${i==k?' aria-current="page"':""}>${p[0]}</a>`).join("");
+$("#main").innerHTML=pages[k][1];scrollTo(0,0);
+if(k=="takeover"){const c=[...document.querySelectorAll("#checks input")],v=()=>{const n=c.filter(x=>!x.checked).length;$("#verdict").textContent=n?`Hold: ${n} check${n>1?"s":""} still open.`:"Go: ready to launch."};c.forEach(x=>x.onchange=v);v();
+Object.keys(probs).forEach(p=>{const b=document.createElement("button");b.textContent=p;b.setAttribute("aria-pressed","false");b.onclick=()=>{$("#answer").textContent=probs[p];[...$("#what").children].forEach(x=>x.setAttribute("aria-pressed",x==b))};$("#what").append(b)})}
+if(k=="launch"){const draw=()=>{$("#tasks").innerHTML=table(["Task","Status"],names.map((n,i)=>[n,`<button data-i="${i}">${states[done[i]]}</button>`]));$("#bar").value=done.reduce((a,b)=>a+b)};draw();$("#tasks").onclick=e=>{const i=e.target.dataset.i;if(i!==undefined){done[i]=(done[i]+1)%3;draw();$(`[data-i="${i}"]`).focus()}}}
+if(k=="contact"){$("#links").innerHTML=table(["Channel","Details"],[["Email",CONTACT.email?`<a href="mailto:${CONTACT.email}">${CONTACT.email}</a>`:"To be added"],["LinkedIn","Bhumika Sharma"],["Phone",`<a href="tel:+91${CONTACT.phone}">+91 ${CONTACT.phone}</a>`]])}
+}
+addEventListener("hashchange",show);show();
+</script></body></html>
